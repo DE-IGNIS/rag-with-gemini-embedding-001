@@ -1,0 +1,30 @@
+Artificial Intelligence: A Comprehensive Overview
+
+Artificial Intelligence (AI) refers to the simulation of human intelligence processes by computer systems. These processes include learning (acquiring information and rules for using it), reasoning (using the rules to reach approximate or definite conclusions), and self-correction.
+
+History of AI:
+The term "Artificial Intelligence" was coined by John McCarthy in 1956 at the Dartmouth Conference. Early AI research in the 1950s and 1960s explored symbolic reasoning and problem-solving. The field went through several "AI winters" — periods of reduced funding and interest — before experiencing a dramatic renaissance driven by deep learning in the 2010s.
+
+Key Branches of AI:
+
+1. Machine Learning (ML): Algorithms that allow systems to learn from data and improve over time without being explicitly programmed. Common techniques include supervised learning, unsupervised learning, and reinforcement learning.
+
+2. Deep Learning: A subset of machine learning that uses neural networks with many layers (hence "deep") to model complex patterns. It powers image recognition, natural language processing, and voice assistants.
+
+3. Natural Language Processing (NLP): Enables machines to understand, interpret, and generate human language. Applications include chatbots, translation services, and sentiment analysis.
+
+4. Computer Vision: Allows machines to interpret and make decisions based on visual input such as images and video. Used in autonomous vehicles, medical imaging, and facial recognition.
+
+5. Robotics: The intersection of AI and mechanical engineering, enabling machines to interact with the physical world.
+
+Large Language Models (LLMs):
+LLMs are a recent breakthrough in AI. Trained on vast corpora of text, they can generate coherent and contextually relevant language. Models like GPT-4 and Gemini represent the state of the art. They are used for coding assistance, summarization, Q&A, and creative writing.
+
+Retrieval-Augmented Generation (RAG):
+RAG is a technique that enhances LLMs by combining them with a retrieval system. Instead of relying solely on the model's parametric memory, RAG retrieves relevant documents at inference time and injects them into the prompt. This grounds the model's response in real, up-to-date information and reduces hallucinations.
+
+Ethical Considerations:
+AI raises significant ethical questions around bias, privacy, transparency, and job displacement. Responsible AI development requires diverse teams, robust testing, and clear governance frameworks.
+
+The Future of AI:
+Researchers are pursuing Artificial General Intelligence (AGI) — a system that can perform any intellectual task a human can. While timelines are debated, the near-term focus is on making AI systems safer, more interpretable, and more aligned with human values.

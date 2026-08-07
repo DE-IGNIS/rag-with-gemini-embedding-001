@@ -1,0 +1,46 @@
+Python Programming Language: An Introduction
+
+Python is a high-level, general-purpose programming language known for its simplicity and readability. Created by Guido van Rossum and first released in 1991, Python emphasizes code readability with its use of significant indentation. Its design philosophy prioritizes programmer productivity and code clarity.
+
+Core Features:
+
+1. Readable Syntax: Python's clean syntax reads almost like plain English, making it accessible to beginners while remaining powerful for experts.
+
+2. Dynamic Typing: Variables do not require explicit type declarations. Python determines types at runtime, allowing for rapid development.
+
+3. Interpreted Language: Python code is executed line-by-line by the Python interpreter, making debugging straightforward and enabling interactive development via the REPL.
+
+4. Extensive Standard Library: Python ships with a rich standard library covering file I/O, networking, data structures, string manipulation, and more — often called "batteries included."
+
+5. Cross-Platform: Python runs on Windows, macOS, Linux, and many other platforms without modification.
+
+Popular Use Cases:
+
+- Data Science and Machine Learning: Libraries like NumPy, Pandas, Scikit-learn, and PyTorch make Python the dominant language for data analysis and ML research.
+- Web Development: Frameworks like Django and Flask enable building robust web applications quickly.
+- Scripting and Automation: Python excels at automating repetitive tasks, file management, and system administration.
+- Scientific Computing: Used extensively in academia for simulations, data visualization (Matplotlib), and research.
+- DevOps and Cloud: Python is widely used for infrastructure-as-code tools, CI/CD pipelines, and cloud automation.
+
+Key Libraries for AI Development:
+
+NumPy: Fundamental package for numerical computing. Provides efficient multi-dimensional arrays and mathematical functions. In RAG systems, NumPy is used to compute cosine similarity between embedding vectors.
+
+google-generativeai: The official Python SDK for the Gemini API. Allows developers to generate text, embeddings, and multimodal content. The embed_content function generates semantic embeddings that capture the meaning of text.
+
+PyPDF2: A pure-Python library for reading PDF files. Enables extraction of text from each page of a PDF document.
+
+python-dotenv: Loads environment variables from a .env file into the process environment. Used to securely manage API keys without hardcoding them in source files.
+
+Virtual Environments (venv):
+Python's built-in venv module creates isolated environments for each project, preventing dependency conflicts. Best practice is to always create a venv before installing packages for a new project.
+
+Package Management with pip:
+pip is Python's package installer. Combined with a requirements.txt file, it enables reproducible environments by listing all project dependencies and their versions.
+
+Python Best Practices:
+- Use descriptive variable and function names
+- Write docstrings for all functions and classes
+- Keep functions small and focused on a single responsibility
+- Use type hints to improve code clarity and IDE support
+- Follow PEP 8 style guidelines for formatting
